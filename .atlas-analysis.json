@@ -1,0 +1,163 @@
+{
+  "projectType": "frontend",
+  "projectName": "React Data Grid",
+  "projectDescription": "Feature-rich and customizable data grid React component with virtualization, sorting, editing, and accessibility.",
+  "theme": "palm",
+  "primaryColor": "#3178C6",
+  "lightColor": "#5B9DD9",
+  "darkColor": "#1E4E7C",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/columns",
+              "concepts/rows",
+              "concepts/virtualization",
+              "concepts/styling"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/cell-editing",
+              "features/row-selection",
+              "features/sorting",
+              "features/column-resizing",
+              "features/column-grouping",
+              "features/row-grouping",
+              "features/frozen-columns",
+              "features/summary-rows",
+              "features/keyboard-navigation",
+              "features/copy-paste",
+              "features/context-menu"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/custom-renderers",
+              "advanced/custom-editors",
+              "advanced/performance",
+              "advanced/accessibility",
+              "advanced/theming"
+            ]
+          },
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/basic-grid",
+              "examples/editable-grid",
+              "examples/tree-view",
+              "examples/master-detail",
+              "examples/infinite-scroll",
+              "examples/variable-row-height"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Components",
+            "pages": [
+              "api/data-grid",
+              "api/tree-data-grid",
+              "api/row",
+              "api/cell",
+              "api/select-cell-formatter",
+              "api/toggle-group"
+            ]
+          },
+          {
+            "group": "Hooks",
+            "pages": [
+              "api/use-row-selection",
+              "api/use-header-row-selection"
+            ]
+          },
+          {
+            "group": "Render Functions",
+            "pages": [
+              "api/render-header-cell",
+              "api/render-text-editor",
+              "api/render-sort-icon",
+              "api/render-sort-priority",
+              "api/render-checkbox",
+              "api/render-toggle-group",
+              "api/render-value"
+            ]
+          },
+          {
+            "group": "Types",
+            "pages": [
+              "api/types/column",
+              "api/types/calculated-column",
+              "api/types/column-group",
+              "api/types/render-props",
+              "api/types/events",
+              "api/types/renderers",
+              "api/types/utilities"
+            ]
+          },
+          {
+            "group": "Context & Utilities",
+            "pages": [
+              "api/data-grid-default-renderers-context",
+              "api/select-column"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Virtualization for handling large datasets efficiently",
+    "Row and column selection with keyboard support",
+    "Multi-column sorting with drag and drop reordering",
+    "Cell editing with custom editors",
+    "Frozen columns and row grouping (TreeDataGrid)",
+    "Column resizing and dragging",
+    "Summary rows (top and bottom)",
+    "Column spanning and grouping",
+    "Copy/paste and cell filling",
+    "Fully accessible with ARIA attributes",
+    "Light and dark mode support",
+    "Customizable renderers for cells, rows, and headers",
+    "Variable row heights",
+    "Right-to-left (RTL) support",
+    "Server-side rendering compatible"
+  ],
+  "publicApiSurface": [
+    "DataGrid",
+    "TreeDataGrid",
+    "Row",
+    "Cell",
+    "SelectColumn",
+    "SelectCellFormatter",
+    "ToggleGroup",
+    "renderHeaderCell",
+    "renderTextEditor",
+    "renderSortIcon",
+    "renderSortPriority",
+    "renderCheckbox",
+    "renderToggleGroup",
+    "renderValue",
+    "useRowSelection",
+    "useHeaderRowSelection",
+    "DataGridDefaultRenderersContext",
+    "SELECT_COLUMN_KEY"
+  ]
+}
